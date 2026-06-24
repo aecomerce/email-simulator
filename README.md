@@ -75,4 +75,4 @@ Body: Hi Vlad, just saying hello!
 
 ---
 
-Built with Python 🐍
+❤️ Inspired by [freeCodeCamp](https://www.freecodecamp.org/)
